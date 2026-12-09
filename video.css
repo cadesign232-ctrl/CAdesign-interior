@@ -1,0 +1,50 @@
+.video-container {
+    position: relative;
+  text-align: center;
+    
+  }
+  video {
+    height: auto;
+    vertical-align: middle;
+    width: 100%;
+  }
+  .overlay-desc {
+    background: rgba(0,0,0,0);
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction:column;
+  }
+  h1 {
+    color: white;
+    font-family: 'Nobile', sans-serif;
+    font-size: 10px;
+    text-align: center;
+  }
+  
+  main {
+    margin: 0 auto;
+    width: 80%;
+  }
+  
+  
+  #main-heading{
+    font-size:20px; 
+    letter-spacing: 2px;;
+    word-spacing:5px;
+    font-weight:bolder;
+    margin:0;
+    text-shadow: 2px 2px black;
+    }
+   
+#main-text{
+    font-size:25px; 
+    letter-spacing:5px;
+    word-spacing:5px;
+    font-weight: bolder ;
+    text-shadow: 2px 2px black;
+    color: white;
+    }
+  

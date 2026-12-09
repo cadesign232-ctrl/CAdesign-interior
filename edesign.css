@@ -1,0 +1,67 @@
+
+
+
+#showcase{
+    background: url("https://img.freepik.com/free-psd/picture-frame-mockup-psd-hanging-modern-living-room-home-decor-interior_53876-114536.jpg?size=626&ext=jpg&uid=R73109961&ga=GA1.2.1254389482.1664238599");
+    background-size:cover;
+    background-blend-mode:multiply;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+    background-attachment:fixed;
+  }
+
+#main-heading{
+    font-size:5vw; 
+    letter-spacing:10px;
+    word-spacing:10px;
+    font-weight:100 bold;
+    margin:0;
+    text-shadow: 2px 2px black;
+    }
+   
+#main-text{
+    font-size:20px; 
+    letter-spacing:10px;
+    word-spacing:5px;
+    font-weight: bolder ;
+    text-shadow: 2px 2px black;
+    }
+    #main-text1{
+      font-size:20px; 
+      letter-spacing:10px;
+      word-spacing:5px;
+      font-weight: bolder ;
+     
+      }
+
+
+    .foot, .credit {
+      display: flex;
+      justify-content: center;
+      text-align: center;
+      margin: 20px;
+      margin-top: 30px;
+    }
+ 
+@media all and (max-width: 800px){
+
+#main-heading{
+font-size: 25px;
+text-align: center;
+}
+#showcase{
+height: 30vh;
+background-attachment: local;
+}
+.des {
+    display: flex;
+    justify-content: center;
+  height: 35vh; 
+  
+}
+} 

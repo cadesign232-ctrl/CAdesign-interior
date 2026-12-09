@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionaire</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="inqu.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+</head>
+<body>
+
+
+  <div id="showcase">
+    <div class="main">   
+   <div id="upperWrap">
+     <div id="upper"><h1>Client</h1></div>
+     </div>
+     <div id="line"></div>
+ <div id="lowerWrap">
+  <div id="lower"><h2>Questionaire</h2></div> 
+   </div>
+ </div>  
+ </div>
+    
+
+    
+    <form id="fs-frm" name="survey-form" accept-charset="utf-8" action="https://formspree.io/f/xeqwwjod" method="post">
+        <fieldset id="fs-frm-inputs">
+            
+          <label for="full-name">Full Name</label>
+          <input type="text" name="name" id="full-name" placeholder="First and Last" required="">
+          <label for="email-address">Email Address</label>
+          <input type="email" name="_replyto" id="email-address" placeholder="email@domain.tld" required="">
+          <fieldset id="fs-frm-selects">
+
+            <label for="design"> 1. What type of design services are you interested in? </label>
+            <select name="design" id="timely" required=""> 
+                <option value="" selected="" disabled="">Choose</option>
+              <option value="refresh">Refresh</option>
+              <option value="colorconsult">Color consult</option>
+              <option value="plan">Layout plan</option>
+              <option value="redesign">Full re-design</option>
+              <option value="house">Design project of a new house</option>
+             
+            </select>
+
+            <label for="room">2. Which room(s) do you want to decorate/redecorate?</label>
+            <select name="room" id="timely" required="">
+              <option value="" selected="" disabled="">Choose</option>
+              <option value="living">Living Room</option>
+              <option value="bedroom">Bedroom</option>
+              <option value="office">Office</option>
+              <option value="kids">Kid's room</option>
+              <option value="house">Full house</option>
+             
+            </select>
+
+            <label for="style"> 3. How would you describe your design style? </label>
+            <select name="style" id="quality" required=""> 
+                <option value="" selected="" disabled="">Choose</option>
+              <option value="contemporary">Contemprorary</option>
+              <option value="traditional">Traditional</option>
+              <option value="casual">Casual</option>
+              <option value="modern">Modern</option>
+              <option value="minimalism">Minimalist</option>
+              <option value="transitional">Transitional</option>
+              <option value="art ">Art Deco</option>
+              <option value="farmhouse">Modern farmhouse</option>
+              
+            </select>
+
+            <label for="color"> 4. Specify your favorite colors. </label>
+            <select name="color" id="quality" required=""> 
+                <option value="" selected="" disabled="">Choose</option>
+              <option value="neutral">Neutral colors</option>
+              <option value="bold">Bold Colors</option>
+              <option value="warm">Warm Neutrals</option>
+              <option value="pink">The Pink of Softness</option>
+              <option value="brown">All Different Browns</option>
+              <option value="violet">Gentle Violet</option>
+              <option value="pastel">Pastels</option>
+              <option value="blue">Shades of blue</option>
+            </select>
+        
+          
+          <label for="message"></label>
+          <div class="label">
+            <label>Please review the following images below. Share your thoughts and opinions about each design style. This will help us get to know your tastes better.</label>
+            <label class="one">Room 1 </label>
+            <img class="img1" src="room1.jpg"alt="room">
+            </div> 
+          <textarea rows="1" name="message" id="message" placeholder="Room 1..." required=""></textarea>   
+          
+          <div class="label">
+            <label class="one">Room 2 </label>
+            <img class="img1" src="room2.jpg"alt="room">
+            </div>
+          <textarea rows="2" name="message" id="message" placeholder="Room 2..." required=""></textarea> 
+
+          <div class="label">
+            <label class="one">Room 3 </label>
+            <img class="img1" src="room3.jpg"alt="room">
+            </div>  
+          <textarea rows="3" name="message" id="message" placeholder="Room 3..." required=""></textarea> 
+          
+          <div class="label">
+            <label class="one">Room 4 </label>
+            <img class="img1" src="room4.jpg"alt="room">
+            </div>     
+          <textarea rows="4" name="message" id="message" placeholder="Room 4..." required=""></textarea> 
+          
+          <div class="label">
+            <label class="one">Room 5 </label>
+            <img class="img1" src="room5.jpg"alt="room"> 
+            </div>  
+          <textarea rows="5" name="message" id="message" placeholder="Room 5..." required=""></textarea> 
+          
+          <label for="message">What is the approximate budget of the project?</label>
+          <textarea rows="6" name="message" id="message" placeholder="$$$" required=""></textarea> 
+          <label for="message">Additional comments</label>
+          <textarea rows="7" name="message" id="message" placeholder="..." required=""></textarea> 
+          
+        </fieldset>
+        <input type="submit" value="SEND QUESTIONAIRE">
+      </form>
+      
+      <a href="index.html" class="list-group-item list-group-item-action list-group-item-secondary d-flex gap-3 py-3" aria-current="true">
+          
+        <div class="d-flex gap-2 w-100 justify-content-center">
+          <div class="position-absolute top-50 start-50 translate-middle align-self-center">
+            
+            <h6 class="mb-0">Go back to Home page</h6>
+          
+          </div>
+          <small class="opacity-50 text-nowrap"></small>
+        </div>
+      </a>
+      <div class="foot">
+        <p>created by CaDesign   |  cadesign232@gmail.com   |   2024 all rights reserved. </p>
+    </div>
+
+      
+      <script src="https://formspree.io/js/formbutton-v1.min.js" defer></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/TextPlugin.min.js"></script>    
+<script src="inqu.js"></script>
+</body>
+</html>

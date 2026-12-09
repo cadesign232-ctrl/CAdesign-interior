@@ -1,0 +1,334 @@
+body {
+    margin: 0;
+    background-color: aliceblue;
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+html{
+   
+    overflow-x: hidden;
+}
+
+html::-webkit-scrollbar{
+    width:1.4rem;
+}
+
+html::-webkit-scrollbar-track{
+    background: var(--dark);
+}
+
+html::-webkit-scrollbar-thumb{
+    background:rgb(28, 95, 37);
+}
+
+#myVideo {   
+    width: 100%;
+}
+
+h3 {
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+    color: rgb(21, 2, 93);
+    font-size: 20px;
+    padding: 10px;
+    font-family: 'Milonga', cursive; 
+}
+h2 {
+    font-family: 'Milonga', cursive;  
+}
+.head {
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    color: rgb(21, 2, 93);
+    font-size: 40px;
+    text-transform: uppercase;
+    padding: 10px;
+    font-family: 'Milonga', cursive;
+}
+    .head:hover {
+    background-color: rgb(42, 130, 53);
+    color: aliceblue;
+    
+}
+.about {
+    display: flex;
+    margin: 20px;   
+    font-family: 'Noto Serif Display', serif;
+    padding: 15px;
+    font-size: 20px;
+    
+}
+.we {
+    padding: 10px; 
+    font-size: 20px; 
+}
+.we:hover {
+    
+    color:  rgb(42, 130, 53);
+    font-weight: bold;
+}
+.portfolio {
+    display: flex;
+    margin: 10px;
+    justify-content: space-evenly;
+}
+.house {
+    display: flex;
+    justify-content:space-evenly;
+    flex-wrap: wrap; 
+    margin: 20px;
+    padding: 10px;       
+}
+.img {
+margin: 10px;
+max-width: 700px;
+flex: 1;
+
+}
+.btn {
+    display: flex;
+    justify-content: center;
+}
+.cta {
+    text-decoration: none;
+    margin: 10px;
+    padding: 20px;
+    background-color: #7fa3d1;
+    color: white;
+    cursor: grab;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-family: 'Noto Sans', sans-serif;
+    
+}
+.cta:hover {
+    background-color: rgb(147, 198, 154);  
+    font-weight: bold;
+    
+}
+.head1 {
+    margin: 40px;
+    display: flex;
+    justify-content: center;
+    color: rgb(21, 2, 93);
+    font-size: 30px;
+    text-transform: uppercase;
+    padding: 10px;
+    font-family: 'Noto Sans', sans-serif;
+}
+.head1:hover {
+    background-color: rgb(42, 130, 53);
+    color: aliceblue;
+}
+.btn1 {
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    color:rgb(21, 2, 93) ;
+    text-transform: uppercase;
+    margin: 30px;
+}
+.btn1:hover {
+    color: rgb(28, 95, 37);
+    font-weight: bold;
+    font-family: 'Noto Sans', sans-serif;
+}
+
+.nav {
+    font-family: 'Noto Serif Display', serif;
+    display: flex;
+    justify-content: flex-end;
+    color:rgb(21, 2, 93);
+    font-size: 15px;   
+    margin: 20px;
+    padding: 10px;   
+   
+}
+.item:hover {
+    color:rgb(28, 95, 37) ;
+    font-weight: bold;   
+    font-size: 18px;
+}
+.item {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Noto Sans', sans-serif;  
+}
+.item1 {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Noto Sans', sans-serif;  
+    margin-right: auto;
+}
+.item1:hover{
+    color:rgb(28, 95, 37) ;
+    font-weight: bold;   
+    font-size: 18px;
+}
+.inst {
+    max-width: 17px;
+    max-height: 17px;
+}
+.service {
+    display: flex;
+    flex-direction: column;
+    
+    margin: 20px;
+}
+.item2 {
+    display: flex;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Noto Sans', sans-serif;  
+    padding: 10px;
+    color:rgb(21, 2, 93);
+    margin: 10px;
+    align-self: center;
+}
+.item2:hover{
+    color: rgb(28, 95, 37);
+    font-weight: bold;
+}
+.navi {
+    width: 0%;
+    margin: 30px;
+}
+.btn2 {
+    display: flex;
+    align-self: flex-start;
+    margin-left: 30px;
+}
+.letter {
+    width: 50px;
+    height: 50px;
+}
+.plan1 {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(173, 204, 231);
+    margin: 20px;
+    padding: 20px;
+
+}
+.plan {
+    display: flex;
+    max-width: 700px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+.letter1 {
+    width: 50px;
+    height: 50px; 
+    align-self: center;  
+}
+
+.btn2:hover {
+ color: rgb(28, 95, 37);
+ font-weight: bold;
+ font-size: 22px ;
+
+}
+.label {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 25px;
+}
+.text {
+    align-self: center;
+    margin: 10px;
+    padding: 10px;
+    font-size: 25px;
+}
+form {
+    margin: 30px;
+}
+.img1 {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+.row {
+display: flex;
+width: 100%;
+justify-content: space-around;
+margin: 20px;  
+}
+
+.navbar-brand {
+    height: 100px;
+    font-family: 'Milonga', cursive; 
+}
+
+.footer{
+    background: #fff;
+    padding:0 10%;
+}
+
+.footer .box-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer .box-container .box{
+    flex:1 1 15rem;
+    margin:2rem;
+}
+
+.footer .box-container .box h3{
+    font-size: 25px;
+    color: rgb(5, 142, 5);
+    padding:1.5rem 0;
+    font-weight: normal;
+    text-align: center;
+    text-shadow: 1px 1px black;
+}
+
+.footer .box-container .box p{
+    font-size: 20px;
+    color:var(--dark);
+    padding:0;
+    text-align: center;
+    text-transform: none;
+}
+
+.footer .box-container .box a{
+    font-size: 1.7rem;
+    color: var(--dark);
+    padding:1rem;
+    display: block;
+    font-size: 30px;
+}
+
+.footer .box-container .box a:hover{
+    color:rgb(5, 142, 5);
+}
+
+.footer .box-container .box p i{
+    padding-right: .5rem;
+    color:rgb(5, 142, 5);
+}
+
+.footer .credit{
+    font-size: 15px;
+    text-align: center;
+    padding-bottom:0.5rem;
+    font-weight: normal;
+    letter-spacing: .1rem;
+    color:var(--dark);
+    margin-bottom: 5rem;
+}
+
+
+
+
+@media all and (max-width: 800px) {
+    
+}
+
+
+
+
